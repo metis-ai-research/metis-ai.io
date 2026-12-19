@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Direction 1 — Mission Operations Room</title>
+<style>
+:root{--room:#080C19;--wall:#1A3EF3;--wall-deep:#1230C4;--ink:#F2F4FB;--steel:#1A2238;--steel-2:#232C47;--legend:#F4E9C8;--dim:#8C95B5}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--room);color:var(--ink);font-family:Bahnschrift,"DIN Alternate","Arial Narrow",Arial,sans-serif}
+body{min-height:100vh;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;justify-content:space-between;padding:20px 48px;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);letter-spacing:0;text-transform:none;font-size:20px;font-weight:600}
+.brand i{width:22px;height:22px;background:linear-gradient(115deg,transparent 30%,var(--wall) 30% 46%,transparent 46% 54%,var(--wall) 54% 70%,transparent 70%)}
+.top nav{display:flex;gap:32px}
+.top nav span:hover{color:var(--ink)}
+.lang{border:1px solid #2A3350;padding:6px 10px}
+.wall{position:relative;margin:0 48px;height:520px;background:var(--wall);overflow:hidden}
+.wall::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.10) 1px,transparent 1px);background-size:80px 80px}
+.wall svg{position:absolute;inset:0;width:100%;height:100%}
+.plot{fill:none;stroke:#fff;stroke-width:2.5;stroke-dasharray:1600;stroke-dashoffset:1600;animation:trace 2.2s cubic-bezier(.4,0,.2,1) .6s forwards}
+.plot.b{animation-delay:.85s}.plot.c{animation-delay:1.1s;stroke-dasharray:8 8 1600;}
+@keyframes trace{to{stroke-dashoffset:0}}
+.tag{fill:#fff;font:600 13px Bahnschrift,Arial;letter-spacing:.14em;opacity:0;animation:fade .4s ease-out forwards}
+.t1{animation-delay:2.2s}.t2{animation-delay:2.45s}.t3{animation-delay:2.7s}
+@keyframes fade{to{opacity:1}}
+.wall-head{position:absolute;left:56px;top:56px;z-index:2}
+.wall-head small{display:block;font-size:13px;letter-spacing:.22em;margin-bottom:22px;opacity:.85}
+h1{font-size:84px;line-height:.95;font-weight:600;letter-spacing:-.01em;max-width:780px;font-stretch:condensed}
+h1 .ln{display:block;overflow:hidden}
+h1 .ln span{display:inline-block;transform:translateY(105%);animation:rise .7s cubic-bezier(.05,.7,.1,1) forwards}
+h1 .ln:nth-child(2) span{animation-delay:.12s}h1 .ln:nth-child(3) span{animation-delay:.24s}
+@keyframes rise{to{transform:none}}
+.wall-meta{position:absolute;right:40px;bottom:32px;text-align:right;font-size:13px;letter-spacing:.18em;line-height:1.8;opacity:.9}
+.consoles{display:grid;grid-template-columns:repeat(4,1fr) 1.25fr;gap:12px;margin:12px 48px 0;flex:1}
+.con{background:var(--steel);padding:18px 18px 20px;display:flex;flex-direction:column;justify-content:space-between;min-height:200px;border-top:3px solid var(--steel-2)}
+.con h3{font-size:13px;letter-spacing:.2em;color:var(--dim);font-weight:500}
+.con p{font-size:22px;line-height:1.15;margin-top:10px}
+.key{display:flex;align-items:center;justify-content:space-between;margin-top:18px;background:#10172B;padding:12px 14px;font-size:14px;letter-spacing:.18em}
+.key b{background:#3A4362;color:#10172B;padding:4px 10px;font-weight:700;letter-spacing:.12em;transition:none}
+.key b.go{animation:go .01s steps(1) forwards}
+.c1 .key b{animation-delay:2.9s}.c2 .key b{animation-delay:3.25s}.c3 .key b{animation-delay:3.6s}.c4 .key b{animation-delay:3.95s}
+@keyframes go{to{background:var(--legend);box-shadow:0 0 0 1px var(--legend)}}
+.loop{font-family:Consolas,monospace;font-size:13px;color:var(--dim);line-height:1.9}
+.cta{background:var(--legend);color:#111;padding:22px;display:flex;flex-direction:column;justify-content:space-between;text-decoration:none}
+.cta h3{color:#555;letter-spacing:.2em;font-size:13px;font-weight:500}
+.cta strong{font-size:30px;line-height:1.05;font-weight:600}
+.cta span{font-size:15px;letter-spacing:.06em;display:flex;justify-content:space-between}
+.cta:hover{background:#fff}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important}}
+.still *{animation-duration:0s!important;animation-delay:0s!important}
+</style><script>if(navigator.webdriver)document.documentElement.classList.add("still")</script></head><body>
+<header class="top"><div class="brand"><i></i>metis ai</div><nav><span>Products</span><span>How we run</span><span>Principles</span><span>Team</span></nav><span class="lang">EN · 日本語</span></header>
+<section class="wall">
+  <svg viewBox="0 0 1344 520" preserveAspectRatio="none" aria-hidden="true">
+    <path class="plot a" d="M0 430 C 300 420, 520 360, 760 250 S 1150 120, 1344 96"/>
+    <path class="plot b" d="M0 470 C 360 460, 600 410, 860 330 S 1180 230, 1344 210"/>
+    <path class="plot c" d="M0 495 C 420 492, 700 470, 980 420 S 1240 360, 1344 340"/>
+    <text class="tag t1" x="1180" y="88">AROTARO</text>
+    <text class="tag t2" x="1210" y="200">BLINC</text>
+    <text class="tag t3" x="1180" y="330">METIS OS</text>
+  </svg>
+  <div class="wall-head"><small>METIS AI RESEARCH · VANCOUVER</small>
+    <h1><span class="ln"><span>Four people.</span></span><span class="ln"><span>AI on the loop.</span></span><span class="ln"><span>Products in flight.</span></span></h1></div>
+  <div class="wall-meta">LIVE PRODUCTS 02<br>AI EMPLOYEES ON DUTY<br>PAC 09:41</div>
+</section>
+<section class="consoles">
+  <div class="con c1"><div><h3>CONSOLE 01 · AROTARO</h3><p>Mental wellness companion, 24/7</p></div><div class="key">STATUS <b class="go">GO</b></div></div>
+  <div class="con c2"><div><h3>CONSOLE 02 · BLINC</h3><p>Every loyalty card, ~60ms from tap to barcode</p></div><div class="key">STATUS <b class="go">GO</b></div></div>
+  <div class="con c3"><div><h3>CONSOLE 03 · METIS OS</h3><p>Where our AI employees work alongside us</p></div><div class="key">LOOP <b class="go">GO</b></div></div>
+  <div class="con c4"><div><h3>FLIGHT LOOP · ILLUSTRATIVE</h3><div class="loop">06:00 morning numbers — written<br>07:12 feedback triaged — 3 plans<br>07:40 roadmap — awaiting approval</div></div><div class="key">TEAM <b class="go">GO</b></div></div>
+  <a class="cta" href="#"><h3>OPEN A CHANNEL</h3><strong>Partner with a small team that ships.</strong><span>info@metis-ai.io <em>→</em></span></a>
+</section>
+<div style="height:24px"></div>
+</body></html>

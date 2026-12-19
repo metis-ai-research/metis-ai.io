@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Departures sketch</title>
+<style>
+  :root{--board:#070D24;--flap:#101A3E;--flap2:#0C1534;--ink:#EEF1FA;--dim:#7C86A8;--blue:#2F55F5;--amber:#F2B035;}
+  *{box-sizing:border-box;margin:0}
+  body{width:1440px;height:900px;background:var(--board);color:var(--ink);font-family:"Arial Narrow","Helvetica Neue",Arial,sans-serif;overflow:hidden}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:28px 64px;border-bottom:1px solid #1B2550}
+  .logo{font:700 22px Arial;letter-spacing:-.02em}.logo b{color:var(--blue)}
+  .links{display:flex;gap:28px;font-size:15px;color:var(--dim);letter-spacing:.08em;text-transform:uppercase}
+  .cta{background:var(--ink);color:var(--board);padding:12px 20px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:14px}
+  .head{display:flex;justify-content:space-between;align-items:flex-end;padding:56px 64px 28px}
+  h1{font-size:92px;line-height:.92;letter-spacing:-.02em;font-weight:700;text-transform:uppercase;font-stretch:condensed}
+  h1 span{color:var(--blue)}
+  .clock{text-align:right;color:var(--dim);font-size:15px;letter-spacing:.14em;text-transform:uppercase}
+  .clock strong{display:block;color:var(--ink);font-size:44px;letter-spacing:.04em}
+  .board{margin:0 64px;border-top:2px solid #1B2550}
+  .row{display:grid;grid-template-columns:260px 1fr 260px 220px;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid #1B2550}
+  .row.hdr{color:var(--dim);font-size:14px;letter-spacing:.18em;text-transform:uppercase;padding:12px 0}
+  .flaps{display:flex;gap:3px}
+  .f{width:30px;height:44px;background:linear-gradient(var(--flap) 49%,#050A1C 49%,#050A1C 51%,var(--flap2) 51%);display:grid;place-items:center;font-size:30px;font-weight:700;border-radius:3px;animation:flip .5s cubic-bezier(.2,0,0,1) both}
+  .f.s{width:22px;height:34px;font-size:22px}
+  @keyframes flip{from{transform:rotateX(90deg);opacity:.2}to{transform:none;opacity:1}}
+  .desc{font-size:22px;color:var(--ink)}
+  .where{font-size:18px;color:var(--dim);letter-spacing:.06em}
+  .st{font-size:18px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+  .st i{width:10px;height:10px;background:var(--amber);display:inline-block}
+  .st.blue i{background:var(--blue)}
+  .foot{display:flex;justify-content:space-between;padding:28px 64px;color:var(--dim);font-size:15px;letter-spacing:.12em;text-transform:uppercase}
+</style></head><body>
+<nav><div class="logo"><b>M</b> metis ai</div><div class="links"><span>Products</span><span>How we run</span><span>Principles</span><span>Team</span><span>EN / 日本語</span></div><div class="cta">Start a conversation →</div></nav>
+<div class="head"><h1>A small team.<br><span>Products in service.</span></h1><div class="clock">Vancouver<strong>09:41</strong>Now running</div></div>
+<div class="board">
+  <div class="row hdr"><div>Product</div><div>Service</div><div>Where</div><div>Status</div></div>
+  <div class="row"><div class="flaps"><span class="f">A</span><span class="f">R</span><span class="f">O</span><span class="f">T</span><span class="f">A</span><span class="f">R</span><span class="f">O</span></div><div class="desc">Mental wellness companion — tarot, astrology, someone to talk to</div><div class="where">arotaro.ai</div><div class="st"><i></i>In service 24/7</div></div>
+  <div class="row"><div class="flaps"><span class="f">B</span><span class="f">L</span><span class="f">I</span><span class="f">N</span><span class="f">C</span></div><div class="desc">Every loyalty card, one tap away — ~60ms tap to barcode</div><div class="where">iOS · Android</div><div class="st"><i></i>In service</div></div>
+  <div class="row"><div class="flaps"><span class="f">M</span><span class="f">E</span><span class="f">T</span><span class="f">I</span><span class="f">S</span><span class="f"> </span><span class="f">O</span><span class="f">S</span></div><div class="desc">AI employees running the company alongside us</div><div class="where">Internal</div><div class="st blue"><i></i>On duty</div></div>
+  <div class="row"><div class="flaps"><span class="f s">0</span><span class="f s">6</span><span class="f s">:</span><span class="f s">0</span><span class="f s">0</span></div><div class="desc" style="color:var(--dim)">Morning numbers written by an AI employee · illustrative</div><div class="where">Metis OS</div><div class="st blue"><i></i>Done</div></div>
+</div>
+<div class="foot"><span>Metis AI Research · Vancouver, BC</span><span>info@metis-ai.io</span></div>
+</body></html>

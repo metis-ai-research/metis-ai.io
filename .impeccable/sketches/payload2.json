@@ -1,0 +1,121 @@
+{
+  "title": "Choose the visual world for metis-ai.io (second hand)",
+  "question": "The re-roll assigned Mission Operations Room. Keep it, take my pick or an alternate, or re-roll again.",
+  "options": [
+    {
+      "id": "assigned-2",
+      "kind": "assigned",
+      "label": "Mission Operations Room",
+      "kicker": "THE ROLL",
+      "lineage": "1960s–70s flight control rooms: a projection wall, rows of consoles, backlit push-button legends, the go/no-go poll",
+      "thesis": "Metis runs like a flight control room: four people at the consoles, AI employees on the loop, and every product reporting GO.",
+      "palette": ["#0A0F1E", "#1A3EF3", "#EEF1FA", "#2A3350", "#F4E9C8"],
+      "materials": ["projection-wall blue field with white plot lines", "matte console steel", "backlit cream push-button legends", "typed loop transcript"],
+      "viewport": "A full-width projection wall in Metis blue: the headline 'Four people. AI on the loop. Products in flight.' set over white trajectory lines for arotaro, Blinc and Metis OS. Below it, a console row of lit legends; the 'Open a channel' button is the brightest key.",
+      "risk": "Can tip into sci-fi cosplay. It has to stay period-sober: no glow and no HUD clutter, just plotted lines, legends and type.",
+      "raised": [
+        {"from": "challenger-alphabet-storm", "raise": "Headlines assemble letter by letter like a teletype on the loop, then hold still and stay readable."},
+        {"from": "challenger-cutting-bench", "raise": "State is a mark, not a color: a GO stamp, a struck line for done, a flag for 'now'."},
+        {"from": "challenger-zoo-map", "raise": "One geometry drives everything: the wall's plot lines also lay out the sections and carry the scroll progress."}
+      ]
+    },
+    {
+      "id": "model-pick-2",
+      "kind": "pick",
+      "label": "Transit Line Map",
+      "kicker": "IMPECCABLE’S PICK",
+      "lineage": "Tokyo Metro and SkyTrain network diagrams",
+      "thesis": "Metis as a transit network: each product is a colored line, and Metis OS is the interchange every line passes through.",
+      "palette": ["#F4F6FB", "#1A3EF3", "#E8603C", "#14A37F", "#0A0F1E"],
+      "materials": ["45° line diagram", "station roundels", "bilingual station signage"],
+      "viewport": "A white field with a blue Metis OS interchange at the center and the arotaro and Blinc lines drawing outward on load. The headline sits like a station name in English and Japanese, and 'Start a conversation' is the terminus.",
+      "risk": "Familiar: the transit map is a well-worn 'network' metaphor, and it adds product colors beside the blue brand."
+    },
+    {
+      "id": "challenger-ikeda",
+      "kind": "challenger",
+      "catalogId": "ikeda-datamatics",
+      "label": "Datamatics Field",
+      "verdict": "competitive",
+      "lineage": "Ryoji Ikeda's data-sublime installations",
+      "thesis": "The company as a dense, strobing data field: barcode columns and sine lattices that resolve into the product names.",
+      "palette": ["#000000", "#FFFFFF"],
+      "materials": ["hairline bars", "monospace numerics", "full-frame inversion"],
+      "viewport": "A black field of hairline bar columns; a sine sweep crosses and 'metis' resolves out of the bars, with product names in tabular mono columns.",
+      "case": "Holds 'impressive' for technical partners, but loses on product clarity and drops the blue brand for pure black and white.",
+      "risk": "Cold, and strobing needs strict reduced-motion handling."
+    },
+    {
+      "id": "challenger-akari",
+      "kind": "challenger",
+      "catalogId": "paper-folds-pleats-deployable-akari-light-sculpture",
+      "label": "Akari Workshop",
+      "verdict": "competitive",
+      "lineage": "Noguchi's washi-and-bamboo akari lights",
+      "thesis": "'Quietly delivered' made literal: each product is a paper lantern that lights up and unfolds as you reach it.",
+      "palette": ["#0E1630", "#F3EBDD", "#B9A27A", "#1A3EF3"],
+      "materials": ["washi glow", "bamboo ribs", "lantern volumes in a dim blue room"],
+      "viewport": "A dim blue room in which three lit paper volumes (arotaro, Blinc, Metis OS) hang at different heights, the headline set in light humanist type and one lantern brighter than the rest.",
+      "case": "Holds identification for the calm, bilingual voice, but loses on clarity about the software itself.",
+      "risk": "Can read as a lifestyle brand rather than a software team."
+    },
+    {
+      "id": "challenger-alphabet-storm",
+      "kind": "challenger",
+      "catalogId": "dream-surreal-impossible-worlds-alphabet-storm",
+      "label": "Alphabet Storm",
+      "verdict": "declined",
+      "lineage": "Surreal typographic weather",
+      "thesis": "Letters condense into words and weather.",
+      "palette": ["#FFFFFF", "#111111", "#B8BEC8"],
+      "materials": ["monumental grotesk", "letter particles"],
+      "viewport": "Letters storm into the word METIS.",
+      "case": "Spectacle without product truth; partners learn nothing.",
+      "risk": "All show.",
+      "kept": "Type that assembles, then holds still and readable."
+    },
+    {
+      "id": "challenger-cutting-bench",
+      "kind": "challenger",
+      "catalogId": "operate-a-cutting-bench-select-rail",
+      "label": "Cutting Bench Rail",
+      "verdict": "declined",
+      "lineage": "Film editors' select rails",
+      "thesis": "Sections strung as frames on a perforated rail.",
+      "palette": ["#000000", "#F26B1D", "#FFFFFF"],
+      "materials": ["film grain", "tape flags"],
+      "viewport": "An orange perforated rail across black.",
+      "case": "Off brand (orange), and an editing metaphor doesn't fit a software studio.",
+      "risk": "A costume.",
+      "kept": "State as a mark, not a hue."
+    },
+    {
+      "id": "challenger-zoo-map",
+      "kind": "challenger",
+      "catalogId": "aww2-zoo-gardens-guide-map",
+      "label": "Garden Guide Map",
+      "verdict": "declined",
+      "lineage": "Flat-colour park guide maps",
+      "thesis": "Sections as swelling lobes of color.",
+      "palette": ["#F5F1E4", "#8ED462", "#FF705D", "#2C2E2A"],
+      "materials": ["flat color lobes", "capsule controls"],
+      "viewport": "A green headland lobe swelling across the fold.",
+      "case": "Playful leisure register; loses on both axes.",
+      "risk": "Unserious for partners.",
+      "kept": "One geometry drives layout, art and state."
+    }
+  ],
+  "reroll": { "registers": ["safer", "bolder"] },
+  "buildPath": { "value": "code", "toggle": false },
+  "canon": true,
+  "canonCard": {
+    "kind": "canon",
+    "label": "The category standard",
+    "thesis": "A premium tech studio site done impeccably: big confident type, real product screens, calm motion.",
+    "palette": ["#05070F", "#F4F6FB", "#1A3EF3"],
+    "materials": ["clean grid", "product screenshots", "subtle scroll reveals"],
+    "viewport": "Large headline and subcopy with one action, then a product screen sliding up beneath it.",
+    "risk": "Polished but interchangeable with every other AI studio."
+  },
+  "steer": true
+}

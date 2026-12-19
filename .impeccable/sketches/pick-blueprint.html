@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Blueprint sketch</title>
+<style>
+  :root{--ground:#14348F;--line:#E8EEFF;--faint:rgba(232,238,255,.18);--note:#9FB6F5}
+  *{box-sizing:border-box;margin:0}
+  body{width:1440px;height:900px;background:var(--ground);color:var(--line);font-family:Georgia,serif;overflow:hidden;
+    background-image:linear-gradient(var(--faint) 1px,transparent 1px),linear-gradient(90deg,var(--faint) 1px,transparent 1px);background-size:48px 48px}
+  nav{display:flex;justify-content:space-between;padding:28px 64px;font:15px "Courier New",monospace;letter-spacing:.1em;text-transform:uppercase}
+  h1{position:absolute;left:64px;top:150px;font-size:88px;line-height:1;font-weight:400;max-width:620px}
+  p{position:absolute;left:64px;top:470px;font:18px/1.6 Arial;max-width:460px;color:var(--note)}
+  .cta{position:absolute;left:64px;top:600px;border:2px solid var(--line);padding:14px 22px;font:700 15px Arial;letter-spacing:.08em;text-transform:uppercase}
+  svg{position:absolute;right:64px;top:110px}
+  .d{fill:none;stroke:var(--line);stroke-width:2;stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 2.4s cubic-bezier(.4,0,.2,1) forwards}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  text{fill:var(--line);font:14px "Courier New",monospace;letter-spacing:.08em}
+  .stamp{position:absolute;right:64px;bottom:40px;border:2px solid var(--line);padding:12px 16px;font:13px "Courier New",monospace;letter-spacing:.1em}
+</style></head><body>
+<nav><span>Metis AI Research</span><span>Products · How we run · Team · EN/日本語</span><span>Start a conversation →</span></nav>
+<h1>Drawn small. Built to run.</h1>
+<p>A four-person Vancouver studio shipping live products — and running the company on AI employees.</p>
+<div class="cta">Start a conversation →</div>
+<svg width="640" height="680" viewBox="0 0 640 680">
+  <rect class="d" x="40" y="40" width="220" height="440" rx="34"/>
+  <rect class="d" x="70" y="120" width="160" height="90" rx="10"/>
+  <path class="d" d="M80 260h140M80 290h140M80 320h100"/>
+  <rect class="d" x="320" y="160" width="290" height="200" rx="12"/>
+  <path class="d" d="M320 200h290M360 240h200M360 270h160M360 300h180"/>
+  <path class="d" d="M260 300 C 290 300, 290 260, 320 260"/>
+  <path class="d" d="M150 500v60M40 560h220"/>
+  <text x="70" y="600">BLINC · ~60MS TAP → BARCODE</text>
+  <text x="330" y="400">METIS OS · AI EMPLOYEES ON DUTY</text>
+  <text x="330" y="430">DWG 003 · INTERNAL</text>
+</svg>
+<div class="stamp">SHEET 1 OF 6 · VANCOUVER BC</div>
+</body></html>

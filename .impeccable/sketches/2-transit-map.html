@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Direction 2 — Transit Line Map</title>
+<style>
+:root{--paper:#F4F6FB;--ink:#0A0F1E;--blue:#1A3EF3;--aro:#E8603C;--blinc:#14A37F;--mute:#6A7290;--rule:#D9DEEC}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:Bahnschrift,"Segoe UI",Arial,sans-serif;min-height:100vh;overflow:hidden}
+.top{display:flex;align-items:center;justify-content:space-between;padding:24px 56px;border-bottom:1px solid var(--rule);font-size:15px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:20px}
+.brand i{width:22px;height:22px;background:linear-gradient(115deg,transparent 30%,var(--blue) 30% 46%,transparent 46% 54%,var(--blue) 54% 70%,transparent 70%)}
+.top nav{display:flex;gap:30px;color:var(--mute)}
+.btn{background:var(--ink);color:#fff;padding:12px 20px;border-radius:999px;font-weight:600}
+.stage{position:relative;height:calc(100vh - 77px);min-height:780px}
+svg.map{position:absolute;inset:0;width:100%;height:100%}
+.line{fill:none;stroke-width:14;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:2400;stroke-dashoffset:2400;animation:draw 1.8s cubic-bezier(.2,0,0,1) forwards}
+.os{stroke:var(--blue);animation-delay:.2s}.aro{stroke:var(--aro);animation-delay:.5s}.bl{stroke:var(--blinc);animation-delay:.7s}
+@keyframes draw{to{stroke-dashoffset:0}}
+.stn{fill:#fff;stroke:var(--ink);stroke-width:4;transform-box:fill-box;transform-origin:center;transform:scale(0);animation:pop .35s cubic-bezier(.2,0,0,1) forwards}
+@keyframes pop{to{transform:scale(1)}}
+.hub{fill:#fff;stroke:var(--ink);stroke-width:5}
+.lbl{font:600 17px Bahnschrift,Arial;fill:var(--ink);opacity:0;animation:f .4s ease-out forwards}
+.lbl.jp{font:500 13px "Yu Gothic","Meiryo",sans-serif;fill:var(--mute)}
+@keyframes f{to{opacity:1}}
+.sign{position:absolute;left:56px;top:64px;max-width:640px}
+.sign .code{display:inline-flex;align-items:center;gap:12px;margin-bottom:28px}
+.sign .code b{width:54px;height:54px;border-radius:50%;border:6px solid var(--blue);display:grid;place-items:center;font-size:18px;font-weight:700}
+.sign .code span{font-size:14px;letter-spacing:.16em;color:var(--mute);text-transform:uppercase}
+h1{font-size:80px;line-height:.98;font-weight:600;letter-spacing:-.02em}
+.jp1{font-family:"Yu Gothic","Meiryo",sans-serif;font-size:22px;color:var(--mute);margin-top:18px;font-weight:500}
+.sub{font-size:19px;line-height:1.55;color:#3A4160;margin-top:26px;max-width:500px}
+.ctas{display:flex;gap:18px;margin-top:36px;align-items:center}
+.ctas .btn{padding:16px 26px;font-size:16px;background:var(--blue)}
+.ctas a{color:var(--ink);font-weight:600}
+.legend{position:absolute;left:56px;bottom:40px;display:flex;gap:28px;font-size:14px;color:var(--mute)}
+.legend i{display:inline-block;width:26px;height:8px;border-radius:4px;margin-right:8px;vertical-align:middle}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important}}
+.still *{animation-duration:0s!important;animation-delay:0s!important}
+</style><script>if(navigator.webdriver)document.documentElement.classList.add("still")</script></head><body>
+<header class="top"><div class="brand"><i></i>metis ai</div><nav><span>Products</span><span>How we run</span><span>Principles</span><span>Team</span><span>EN · 日本語</span></nav><span class="btn">Start a conversation →</span></header>
+<div class="stage">
+  <svg class="map" viewBox="0 0 1440 823" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <path class="line os" d="M760 700 L 1000 460 L 1360 460"/>
+    <path class="line aro" d="M1000 120 L 1000 460 L 1180 640 L 1380 640"/>
+    <path class="line bl" d="M780 300 L 940 460 L 1060 460 L 1240 280 L 1390 280"/>
+    <rect class="hub" x="930" y="430" width="140" height="60" rx="30"/>
+    <text class="lbl" x="948" y="467" style="animation-delay:1.5s">METIS OS</text>
+    <text class="lbl jp" x="1090" y="500" style="animation-delay:1.6s">メティスOS · 乗換</text>
+    <circle class="stn" cx="1000" cy="160" r="14" style="animation-delay:1.3s"/><text class="lbl" x="1026" y="166" style="animation-delay:1.4s">arotaro.ai</text>
+    <circle class="stn" cx="1000" cy="300" r="14" style="animation-delay:1.35s"/><text class="lbl" x="1026" y="306" style="animation-delay:1.45s">Tarot · Astrology · 24/7</text>
+    <circle class="stn" cx="1380" cy="640" r="14" style="animation-delay:1.5s"/><text class="lbl" x="1230" y="680" style="animation-delay:1.6s">Counselling, anytime</text>
+    <circle class="stn" cx="1240" cy="280" r="14" style="animation-delay:1.55s"/><text class="lbl" x="1170" y="250" style="animation-delay:1.65s">Blinc · iOS / Android</text>
+    <circle class="stn" cx="1390" cy="280" r="14" style="animation-delay:1.6s"/><text class="lbl" x="1300" y="320" style="animation-delay:1.7s">~60ms tap → barcode</text>
+    <circle class="stn" cx="760" cy="700" r="14" style="animation-delay:1.65s"/><text class="lbl" x="560" y="740" style="animation-delay:1.75s">AI employees · on duty</text>
+  </svg>
+  <div class="sign">
+    <div class="code"><b>M</b><span>Metis AI Research · Vancouver</span></div>
+    <h1>Every product we run passes through one place.</h1>
+    <p class="jp1">すべてのプロダクトは、ひとつの場所を通る。</p>
+    <p class="sub">A four-person studio shipping live products — and running the company on AI employees in Metis OS.</p>
+    <div class="ctas"><span class="btn">Start a conversation →</span><a>See the lines ↓</a></div>
+  </div>
+  <div class="legend"><span><i style="background:var(--aro)"></i>arotaro line</span><span><i style="background:var(--blinc)"></i>Blinc line</span><span><i style="background:var(--blue)"></i>Metis OS</span></div>
+</div>
+</body></html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Direction 3 — Datamatics Field</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#000;color:#fff;font-family:Consolas,"Cascadia Mono",monospace;min-height:100vh;overflow:hidden}
+canvas{position:fixed;inset:0;width:100%;height:100%}
+.top{position:relative;z-index:2;display:flex;justify-content:space-between;padding:22px 48px;font-size:13px;letter-spacing:.16em;text-transform:uppercase}
+.top nav{display:flex;gap:28px;opacity:.7}
+.cta-top{border:1px solid #fff;padding:8px 14px}
+.hero{position:relative;z-index:2;padding:0 48px;margin-top:150px}
+h1{font-family:Bahnschrift,Arial,sans-serif;font-size:168px;line-height:.85;font-weight:700;letter-spacing:-.04em;mix-blend-mode:difference}
+.row{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:0;margin-top:56px;border-top:1px solid #fff}
+.cell{padding:16px 16px 18px 0;font-size:13px;line-height:1.7;border-right:1px solid rgba(255,255,255,.25);padding-left:16px}
+.cell:first-child{padding-left:0}
+.cell b{display:block;font-size:12px;letter-spacing:.2em;opacity:.6;font-weight:400;margin-bottom:6px}
+.cell strong{font-size:20px;font-family:Bahnschrift,Arial;font-weight:600}
+.go{display:inline-block;margin-top:22px;background:#fff;color:#000;padding:16px 24px;font-size:14px;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+</style></head><body>
+<canvas id="c" aria-hidden="true"></canvas>
+<header class="top"><span>metis ai research</span><nav><span>Products</span><span>How we run</span><span>Principles</span><span>Team</span><span>EN/日本語</span></nav><span class="cta-top">info@metis-ai.io</span></header>
+<section class="hero">
+  <h1>Small team.<br>Running on AI.</h1>
+  <div class="row">
+    <div class="cell"><b>00 / STUDIO</b>Vancouver, BC. Four people, more than one live product.<br><span class="go">Start a conversation →</span></div>
+    <div class="cell"><b>01 / AROTARO</b><strong>24/7</strong><br>mental wellness companion · arotaro.ai</div>
+    <div class="cell"><b>02 / BLINC</b><strong>~60 ms</strong><br>tap → barcode · iOS · Android</div>
+    <div class="cell"><b>03 / METIS OS</b><strong>AI employees</strong><br>reports · triage · roadmaps</div>
+  </div>
+</section>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d');let W,H;
+function size(){W=c.width=innerWidth*devicePixelRatio;H=c.height=innerHeight*devicePixelRatio}size();addEventListener('resize',size);
+let s=7;const r=()=>(s=(s*16807)%2147483647)/2147483647;const bars=[];for(let i=0;i<420;i++)bars.push([r(),r()]);
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;let t=0;
+function draw(){x.fillStyle='#000';x.fillRect(0,0,W,H);const n=bars.length,bw=W/n;
+ for(let i=0;i<n;i++){const v=bars[i][0],ph=bars[i][1];const on=Math.sin(i*.09+t*.02+ph*6)>.35-v*.5;if(on){x.fillStyle='rgba(255,255,255,'+(.08+v*.22)+')';x.fillRect(i*bw,0,Math.max(1,bw*v),H*0.62)}}
+ x.strokeStyle='#fff';x.lineWidth=1.2*devicePixelRatio;x.beginPath();for(let px=0;px<W;px+=4){const y=H*.55+Math.sin(px/W*Math.PI*4+t*.03)*H*.08;px?x.lineTo(px,y):x.moveTo(px,y)}x.stroke();
+ if(!still){t++;requestAnimationFrame(draw)}}
+draw();
+</script>
+</body></html>
